@@ -1,0 +1,33 @@
+.activity{
+    text-align: left;
+    
+} 
+.act{
+    text-align: right;
+}
+.topnav{
+    background-color:rgb(156, 215, 215);
+    text-align: center;
+    word-spacing: 20px;
+    
+}
+
+#coder{
+    width: 100%;
+    color:blue;
+    align-items: center;
+}
+h2{
+    width: 100%;
+    align-items: center;
+}
+#uid{
+    color:gray;
+}
+.dot {
+  height: 25px;
+  width: 25px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+}
