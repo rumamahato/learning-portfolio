@@ -31,3 +31,271 @@ h2{
   border-radius: 50%;
   display: inline-block;
 }
+.circle {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.fb {
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.be{
+  width: 40px;
+  height: 40px;
+  background-color: #3498db;
+  color: rgb(10, 6, 6);
+  border-radius: 50%; /* Yesle box lai circle banaucha */
+  display: flex;
+  justify-content: center; /* Text lai center ma lyauna */
+  align-items: center;     /* Text lai bich ma rakhna */
+  font-size: 20px;
+}
+
+
+.total {
+  display: flex;
+  justify-content: space-between; /* Yesle left, center, ra right ma barabar thau dinchha */
+  width: 100%;
+}
+.rectangle{
+    width:300px;
+    height: 400px;
+    background-color:blue;
+    border-radius: 20px;
+}
+.small{
+    width: 40px;
+    height:40px;
+    background-color: skyblue;
+    border: spacing 20px;
+    border-radius: 10px;
+    padding: 10px;
+    position : relative;
+    right: 20px;
+    left:20px;
+    top:20px;
+    bottom: 15px;
+}
+.rec{
+    width: 25px;
+    height:35px;
+    background-color:white;
+    border: spacing 20px;
+    border-radius: 10px;
+    padding: 10px;
+    position : relative;
+    right: 20px;
+    left:20px;
+    top:20px;
+    bottom: 15px;
+}
+h6{    
+   position : relative;
+    bottom: 30px;
+    left: 10px;
+}
+#tt{    
+   position : relative;
+    bottom: 45px;
+    left: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.web {
+    width: 300px;
+    height: 400px;
+    background-color: rgb(101, 220, 247);
+    border-radius: 20px;
+}
+
+.int {
+    width: 300px;
+    height: 400px;
+    background-color: rgb(177, 232, 244);
+    border-radius: 20px;
+}
+
+h1 {
+    position: relative;
+    top: 32px;
+    left: 30px;
+}
+.photo{
+    position: relative;
+    left: 700px;
+    bottom: 200px;
+}
+
+
+.design{
+    position: relative;
+    left: 800px;
+    bottom: 400px;
+}
+.portal{
+    background-color: rgb(117, 117, 241);
+    height:500px;    
+}
+.game{
+    background-color: rgb(189, 189, 232); 
+    border-radius: 5px;
+    height:300px;
+    width:500px;
+    position:relative;
+    left:20px;
+
+}
+.high{
+    position: relative;
+    left:30px;
+}
+.cina{
+    background-color: rgb(189, 189, 232); 
+    border-radius: 5px;
+    height:300px;
+    width:500px;
+    position:relative;
+    left:700px;
+    bottom:320px;
+}
+
+.equal{
+    position: relative;
+    left:30px;
+}
+
+.qmij{
+    position:relative;
+    left:150px;
+    bottom:55px;
+
+}
+.amil{
+    display: flex;
+    gap:250px;
+    align-items: center;
+
+}
+
+.new{
+    position: relative;
+    left:700px;
+    display: flex;
+    bottom:220px;
+}
+#mail{
+    position:relative;
+    top:30px;    
+    right: 120px;
+    width: 260px;
+    height:40px;
+}
+
+#mine{
+    background-color: black;
+    position:relative;
+    right:163px;
+    width:30px;
+    height: 30px;
+    top:35px
+}
+
+.circular {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    position:relative;
+    bottom:185px;
+    left:800px;
+}
+
+.fb {
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.be{
+  width: 30px;
+  height: 30px;
+  background-color: #3498db;
+  color: rgb(10, 6, 6);
+  border-radius: 50%; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  font-size: 20px;
+}
+.talk-button {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    color: white;
+    position: relative;
+    left: 60px;
+
+    clip-path: polygon(
+        50% 0%, 56% 4%, 62% 1%, 67% 6%,
+        73% 4%, 77% 10%, 83% 9%, 86% 15%,
+        92% 16%, 93% 22%, 98% 27%, 95% 33%,
+        100% 39%, 96% 45%, 100% 51%, 96% 57%,
+        99% 63%, 94% 68%, 95% 74%, 89% 78%,
+        88% 84%, 82% 86%, 78% 92%, 72% 90%,
+        67% 96%, 61% 93%, 55% 100%, 49% 96%,
+        43% 100%, 38% 94%, 32% 97%, 27% 91%,
+        21% 92%, 18% 86%, 12% 83%, 13% 77%,
+        7% 73%, 10% 67%, 4% 62%, 7% 56%,
+        0% 50%, 5% 44%, 1% 38%, 6% 32%,
+        3% 26%, 9% 21%, 10% 15%, 16% 13%,
+        20% 7%, 26% 9%, 32% 3%, 38% 6%,
+        44% 1%
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.talk-button p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.talk-button span {
+    font-size: 35px;
+    font-weight: 300;
+    margin-top: 15px;
+}
+
+.talk-button:hover {
+    transform: scale(1.08);
+}
+
+
+
+
+
+
